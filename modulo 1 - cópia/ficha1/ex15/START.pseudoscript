@@ -1,0 +1,10 @@
+15. Escreva um programa que determine se um ano é ou não um número primo.
+entrada("Insira o ano para verificar se é primo", n);
+se(n==3):
+    imprime("É Número primo");
+senao(n%2!=0 E n%3=!0 ):
+    imprime("É Número primo");
+senao(n%2==0 OU n%3==0):
+    imprime("Não é numero primo");
+senao:
+    imprime("ERRO");

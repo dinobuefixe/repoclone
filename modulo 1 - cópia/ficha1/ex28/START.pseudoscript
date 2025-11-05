@@ -1,0 +1,17 @@
+28. Faça um programa que determine se um número é primo de Mersenne.
+
+entrada("Insira um número para saber se é primo de Mersenne",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+n=0;
+enquanto(n<10000):
+    se(énumeroprimo(n)==verdade):
+        result=(2^n)-1;
+        n=n+1;
+        se(result==numero):
+            imprime("{numero} é primo de mersenne");
+            fechar;
+    
+
+imprime("Não é primo de mersenne")

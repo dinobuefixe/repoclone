@@ -1,0 +1,9 @@
+16. Faça um programa que determine se uma pessoa pode votar, considerando a idade mínima
+de 16 anos.
+entrada("Insira a sua idade", idade);
+se(idade>=16):
+    imprime("Pode votar");
+senao(idade<16):
+    imprime("Não pode votar");
+senao:
+    imprime("Inválido/Erro");

@@ -1,0 +1,13 @@
+29. Desenvolva um programa que calcule o fatorial de um número.
+
+entrada("Insira um número para descobrir se é um quadrado perfeito",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+i=numero;
+result=1;
+enquanto(contador<=numero):
+    result=result*i;
+    i=i-1;
+    contador=contador+1;
+imprime("O fatorial de {numero} é {result}");

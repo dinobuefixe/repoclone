@@ -1,0 +1,18 @@
+24. Faça um programa que verifique se um ano é ou não um número de Armstrong.
+entrada("Insira um Número para verificar se é um numero de armstrong",numero);
+se(numero nao for inteiro):
+    imprime("ERRO");
+    fechar;
+i=1;
+lista=[];
+result=0;
+cada caracter(numero):
+    adicionar.lista(o caracter selecionado);
+  
+enquanto(i<=numerocaracter(numero)):
+    result=result+lista[i]^numerocaracter(numero);
+    se(numero==result):
+        imprime("O Número é de armstrong");
+
+imprime("O Número não é de armstrong");
+

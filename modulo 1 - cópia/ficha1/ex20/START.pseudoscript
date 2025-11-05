@@ -1,0 +1,17 @@
+20. Faça um programa que verifique se uma palavra é um palíndromo.
+entrada("insira uma palavra ou sequencia de numeros para verificar se é palindromo", variavel);
+i=1;
+final=[];
+enquanto(numerocaracteres(variavel)<=i):
+    cada caracter(variavel):
+        adicionar.final(o caracter selecionado);
+    i=i+1;
+i=1;
+enquanto(numerocaracteres(variavel)<=i):
+    cada(caracter(variavel)):
+        resultado=resultado+"{final[-i]}";
+    i=i+1;
+se(resultado==variavel):
+    imprime("A sequencia é um palindromo");
+senao:
+    imprime("A sequencia não é um palindromo");

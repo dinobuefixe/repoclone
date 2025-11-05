@@ -1,0 +1,13 @@
+22. Crie um programa que calcule o valor do aluguer de um carro, considerando €50,00 por dia e
+€0,20 por quilômetro rodado.
+entrada("Insira quantos dias tiveste o carro?",dias);
+se(dias nao for inteiro):
+    imprime("ERRO");
+    fechar;
+entrada("Insira quantos quilometros andou com o carro", km);
+se(km nao for inteiro OU km nao for float):
+    imprime("ERRO");
+    fechar;
+
+total=km*0,2+dia*50;
+imprime("O total irá ser: {total}");

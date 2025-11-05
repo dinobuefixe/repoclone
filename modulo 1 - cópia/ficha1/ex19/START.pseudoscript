@@ -1,0 +1,11 @@
+19. Escreva um programa que calcule o desconto do NISS de um salário, considerando 11%
+para salários até €1.100,00 e 27,5% para salários acima desse valor.
+entrada("Insira o seu salario bruto", salbrut);
+se (salbrut nao for int OU salbrut nao for float):
+    imprime("ERRO");
+    fechar;
+se(salbrut>1100):
+    salliquid=salbrut-(salbrut(27,5/100));
+senao(salbrut<=1100):
+    salliquid=salbrut-(salbrut(11/100));
+imprime("O Seu salario liquido será {salliquid}");

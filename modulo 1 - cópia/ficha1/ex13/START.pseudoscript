@@ -1,0 +1,8 @@
+13. Desenvolva um programa que calcule o valor do transporte de acordo com a distância
+percorrida, sendo €1,50 por quilômetro.
+entrada("Insira a quantidade de quilometros que percorreu", km);
+se(km for int OU km for float):
+    preco=km*1,5;
+    imprime("O preço do transporte é {preco}");
+senao:
+    imprime("ERRO");

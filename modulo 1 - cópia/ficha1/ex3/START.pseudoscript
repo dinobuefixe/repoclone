@@ -1,0 +1,10 @@
+3. Faça um programa que determine se um ano é bissexto.
+entrada("Insira um ano", ano);
+se(ano%4==0):
+    imprime("O Ano é bissexto");
+senao(ano%4!=0):
+    imprime("O Ano não é bissexto");
+senao:
+    imprime("ERRO");
+
+    

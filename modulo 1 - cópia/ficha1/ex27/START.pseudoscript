@@ -1,0 +1,19 @@
+27. Escreva um programa que classifique um triângulo como retângulo, obtusângulo ou
+acutângulo.
+
+entrada("Insira o primeiro angulo do triangulo", lado1);
+entrada("Insira o segundo angulo do triangulo", lado2);
+entrada("Insira o terceiro angulo do triangulo", lado3);
+
+se((lado1 for int OU lado1 for float) E
+(lado2 for int OU lado2 for float) E 
+(lado3 for int OU lado3 for float)):
+    se(lado1==90 OU lado2==90 OU lado3==90):
+        imprime("O triangulo é retangulo");
+    senao(lado1>90 OU lado2>90 OU lado3>90):
+        imprime("O triangulo é obtusângulo");
+    senao:
+        imprime("O triangulo é acutângulo."):
+senao:
+    imprime("ERRO");
+    fechar;

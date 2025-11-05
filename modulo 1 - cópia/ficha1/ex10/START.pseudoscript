@@ -1,0 +1,18 @@
+10. Crie um programa que determine se um triângulo é equilátero, isósceles ou escaleno.
+entrada("Insere o primeiro lado de um triangulo", lado1);
+entrada("Insere o segundo lado de um triangulo", lado2);
+entrada("Insere o terceiro lado de um triangulo", lado3);
+
+se((lado1 for int OU lado1 for float) E
+(lado2 for int OU lado2 for float) E 
+(lado3 for int OU lado3 for float)):
+    se(lado1==lado2 E lado2==lado3):
+        imprime("O triangulo é equilatero");
+    senao(lado1!=lado2 E lado2!=lado3):
+        imprime("O triangulo é obtusangulo");
+    senao:
+        imprime("O triangulo é isosceles"):
+senao:
+    imprime("ERRO");
+    fechar;
+

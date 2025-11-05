@@ -1,0 +1,10 @@
+2. Crie um programa que verifique se um número é par ou ímpar.
+entrada("Insira um Número", numero);
+se (numero%2==0):
+    imprime("Número Par");
+senao(numero%2!=0):
+    imprime("Número Impar");
+senao(numero==0):
+    imprime("Numero é 0");
+senao:
+    imprime("ERRO");

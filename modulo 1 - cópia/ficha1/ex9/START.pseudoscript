@@ -1,0 +1,13 @@
+9. Desenvolva um programa que calcule o preço final de um produto, considerando um
+desconto de 10% se o valor for superior a €100,00.
+entrada("Insira o preço de um produto", produto);
+se(produto for int OU produto for float):
+    se(produto>100):
+        desconto=produto/10;
+        preco=produto-desconto;
+        imprime("O preço final é {preco}");
+    senao:
+        imprime("NAO TENS DESCONTO POSER");
+senao:
+    imprime("ERRO");
+    fechar;

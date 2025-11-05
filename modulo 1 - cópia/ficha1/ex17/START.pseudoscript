@@ -1,0 +1,14 @@
+17. Desenvolva um programa que classifique uma pessoa como criança (0-12 anos),
+adolescente (13-17 anos), adulto (18-59 anos) ou idoso (60 anos ou mais).
+entrada("Insira a sua idade",idade);
+se(idade>=0 E idade<=12):
+    imprime("Criança");
+senao(idade>=13 E idade<=17):
+    imprime("Adolescente");
+senao(idade>=18 E idade<=59):
+    imprime("Adulto");
+senao(idade>=60 E idade<=100):
+    imprime("Idoso");
+senao:
+    imprime("ERRO")
+    

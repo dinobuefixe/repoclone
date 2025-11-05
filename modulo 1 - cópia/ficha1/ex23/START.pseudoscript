@@ -1,0 +1,15 @@
+23. Escreva um programa que determine se um número é um número de Fibonacci.
+entrada("Insira um número para descobrir se é de fibonacci",numero);
+se(numero nao for inteiro):
+    imprime("ERRO");
+    fechar;
+valor1=1;
+valor2=1;
+enquanto(result<=numero):
+    result=valor1+valor2;
+    valor1=valor2;
+    valor2=result;
+se(numero==result):
+    imprime("O número é de fibonacci");
+senao:
+    imprime("O número não é de fibonacci");

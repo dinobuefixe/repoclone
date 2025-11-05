@@ -1,0 +1,9 @@
+25. Desenvolva um programa que calcule a raiz quadrada de um número, se o número for
+positivo.
+
+entrada("Insira um número para fazer a sua raiz quadrada",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+result=raizquadradade(numero);
+imprime("A raiz quadrada é {result}");

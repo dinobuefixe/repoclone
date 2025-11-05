@@ -1,0 +1,10 @@
+8. Escreva um programa que determine se um caractere é uma vogal ou consoante.
+vogais=[a,e,i,o,u,A,E,I,O,U];
+consoantes=[q,w,r,t,y,p,s,d,f,g,h,j,k,l,z,x,c,v,b,n,m,Q,W,R,T,Y,P,S,D,F,G,H,J,K,L,Z,X,C,V,B,N,M] se fosse preciso usar aspas usaria nao sei se nesta linguagem precisa mas faz sentido
+entrada("Insira uma letra", letra);
+se(letra EM vogais):
+    imprime("Letra é uma vogal");
+senao(letra EM consoantes):
+    imprime("A letra é uma consoante");
+senao:
+    imprime("ERRO");

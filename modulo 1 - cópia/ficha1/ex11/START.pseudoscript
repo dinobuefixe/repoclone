@@ -1,0 +1,19 @@
+11. Escreva um programa que calcule o IMC (Índice de Massa Corporal) e classifique a situação
+do usuário (abaixo do peso, peso normal, acima do peso).
+entrada("Insira o seu peso", peso);
+entrada("Insira a sua altura", altura);
+imc = peso / (altura x altura);
+se(imc>=40):
+    imprime("A sua classificação é Obesidade grau 3");
+senao(imc<40 E imc>=35):
+    imprime("A sua classificação é Obesidade grau 2");
+senao(imc<35 E imc>=30):
+    imprime("A sua classificação é de Obesidade grau 1");
+senao(imc<30 E imc>=25):
+    imprime("A sua classificação é de sobrepeso");
+senao(imc<25 E imc>=18,5):
+    imprime("A sua classificação é Normal");
+senao(imc<18,5):
+    imprime("A sua classificação é Magreza");
+senao:
+    imprime("ERRO");

@@ -1,0 +1,14 @@
+30. Crie um programa que determine se um número é primo de Fermat.
+
+entrada("Insira um número para saber se é primo de fermat",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+n=0;
+enquanto(n<10000):
+    result=2^(2^(i))+1;
+    n=n+1;
+    se(result==numero):
+        imprime("{numero} é primo de fermat");
+        fechar;
+imprime("Não é primo de fermat")

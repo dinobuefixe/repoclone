@@ -1,0 +1,12 @@
+7. Faça um programa que determine se um número é primo.
+entrada("Insira um número para verificar se é primo", n);
+
+entrada("Insira um número para fazer a sua raiz quadrada",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+
+se(énumeroprimo(n)==verdade):
+    imprime("É numero primo");
+senao:
+    imprime("Não é numero primo");

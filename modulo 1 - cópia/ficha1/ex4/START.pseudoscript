@@ -1,0 +1,11 @@
+4. Escreva um programa que compare dois números e imprima o maior.
+entrada("Insira o primeiro número", n1);
+entrada("Insira o segundo número", n2);
+se(n1<n2):
+    imprime("{n1} < {n2}");
+senao(n1>n2):
+    imprime("{n1} > {n2}");
+senao(n1==n2):
+    imprime("{n1} = {n2}");
+senao:
+    imprime("ERRO");

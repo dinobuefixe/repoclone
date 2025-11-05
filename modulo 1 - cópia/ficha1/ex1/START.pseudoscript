@@ -1,0 +1,10 @@
+1. Escreva um programa que determine se um número é positivo, negativo ou zero.
+entrada("Insira um Número", numero);
+se (numero<0):
+    imprime("Número Negativo");
+senao (numero>0):
+    imprime("Número Positivo");
+senao(numero==0)
+    imprime("O Número é 0");
+senao:
+    imprime("ERRO");

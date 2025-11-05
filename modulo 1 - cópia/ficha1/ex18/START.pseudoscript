@@ -1,0 +1,15 @@
+18. Crie um programa que determine se um número é uma potência de 2.
+entrada("Insira um número",numero);
+se(numero nao for int):
+    imprime("ERRO");
+    fechar;
+x=0;
+result=2;
+enquanto(x<50){   
+    result=result*2;
+    se(numero==result):
+        imprime("O Número é uma potencia de 2");
+        exit;
+    x=x+1;
+}
+imprime("Não é uma potencia de 2");

@@ -1,0 +1,13 @@
+5. Desenvolva um programa que calcule a média de três notas e indique se o aluno foi
+aprovado (média >= 7) ou reprovado.
+
+entrada("Insira a sua primeira nota", nota1);
+entrada("Insira a sua segunda nota", nota2);
+entrada("Insira a sua terceira nota", nota3);
+media=(nota1+nota2+nota3)/3;
+se (media>=7):
+    imprime("APROVADO:))))) YIPEEEEEEEEE");
+senao(media<7):
+    imprime("reprovado:(");
+senao:
+    imprime("ERRO");

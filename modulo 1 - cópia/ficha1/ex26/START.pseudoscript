@@ -1,0 +1,11 @@
+26. Crie um programa que determine se um número é um quadrado perfeito.
+
+entrada("Insira um número para descobrir se é um quadrado perfeito",numero);
+se(numero <= 0 OU numero nao for inteiro):
+    imprimir("ERRO");
+    fechar;
+result=raizquadradade(numero);
+se(result for inteiro):
+    imprime("O número é um quadrado perfeito");
+senao:
+    imprime("O número não é um quadrado perfeito");

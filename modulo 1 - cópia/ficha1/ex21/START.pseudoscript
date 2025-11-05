@@ -1,0 +1,13 @@
+21. Desenvolva um programa que determine se um número é triangular.
+entrada("Insira um Número para saber se é triangular", numero);
+se(numero nao for int):
+    imprime("ERRO");
+    fechar;
+contador=1;
+final=0;
+enquanto(numero<final):        
+    final=final+contador;     
+    contador=contador+1;
+se(numero==final):
+    imprime("O Número é triangular");
+         
