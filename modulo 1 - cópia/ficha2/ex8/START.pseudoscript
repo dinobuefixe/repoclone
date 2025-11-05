@@ -1,0 +1,40 @@
+8. Verifique se um elemento está presente num array.
+
+funcao mostrar(lista[]):
+    i=1;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<=5):
+        imprime("{lista[i]} \n");
+
+
+imprime("Seja bem vindo :333");
+imprime("Insira 5 números para adicionar a um array");
+i=1;
+lista[];
+enquanto(i<=5):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+mostrar(lista[]);
+
+numero=false;
+enquanto(numero==false):
+    entrada("Que número quer ver se está na lista?", verificar);
+    se(numero É INT):
+        imprime("Válido");
+        numero=true;
+    senao:
+        imprime("Erro, Repita");
+
+se(verificar EM lista):
+    imprime("O elemento está na lista");
+senao:
+    imprime("O elemento não está na lista");

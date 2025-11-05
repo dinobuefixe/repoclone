@@ -1,0 +1,9 @@
+11. Inicialize um array com 5 repetições do número 3.
+lista=[3,3,3,3,3]
+funcao mostrar(lista[]):
+    i=1;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<=5):
+        imprime("{lista[i]} \n");
+
+mostrar(lista[]);

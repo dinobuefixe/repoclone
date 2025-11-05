@@ -1,0 +1,28 @@
+39. Substitua todas as ocorrências de uma letra por outra numa string.
+
+funcao receber()
+    sair=false;
+    enquanto(sair==false):
+        entrada("Insira uma palavra", palavra);
+        se(palavra É string):
+            sair=true;
+        senao:
+            imprime("ERRO INSIRA UMA PALAVRA, TENTE NOVAMENTE.");
+    return palavra;
+
+entrada("Insira a letra que quer ser substituida", substi);
+entrada("Insira a letra para qual quer ser trocada", final);
+
+palavra=receber();
+i=0;
+cada(caracter EM palara)
+    se(caracter==substi):
+        lista[i]=final;
+    senao:
+        lista[i]=caracter
+    i=i+1;
+
+imprime("A palavra final ficou assim: {lista}");
+
+
+

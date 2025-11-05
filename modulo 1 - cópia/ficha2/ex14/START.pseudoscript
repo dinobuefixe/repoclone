@@ -1,0 +1,26 @@
+14. Some os elementos de dois arrays e armazene o resultado num terceiro array.
+funcao mostrar(lista[]):
+    i=1;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<=5):
+        imprime("{lista[i]} \n");
+
+
+imprime("Seja bem vindo :333");
+imprime("Insira 2 números para adicionar a um array e depois os somar");
+i=1;
+lista[];
+enquanto(i<=2):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+lista[2]=lista[0]+lista[1];
+mostrar(list[]);

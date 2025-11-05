@@ -1,0 +1,35 @@
+20. Encontre a média dos valores num array.
+
+funcao mostrar(lista[]):
+    i=0;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<tamanho(lista[])):
+        imprime("{lista[i]} \n");
+        i=i+1;
+
+imprime("Insira números para adicionar a um array, caso queira sair escreva STOP");
+sair=false;
+lista[];
+enquanto(sair==false):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao(adicionar == "STOP"):
+            sair=true;
+        senao:
+            imprime("Erro, Repita");
+
+mostrar(lista[]);
+i=1;
+enquanto(i<=tamanho(lista[])):
+    soma=lista[i-1]+soma;
+
+media=soma/tamanho(lista[]);
+
+mostrar(lista[]);
+imprime("A média é {media}");

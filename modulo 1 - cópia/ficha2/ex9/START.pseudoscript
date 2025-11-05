@@ -1,0 +1,9 @@
+9. Inicialize um array com os números de 1 a 10.
+lista=[1,2,3,4,5,6,7,8,9,10]
+funcao mostrar(lista[]):
+    i=1;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<=5):
+        imprime("{lista[i]} \n");
+
+mostrar(lista[]);

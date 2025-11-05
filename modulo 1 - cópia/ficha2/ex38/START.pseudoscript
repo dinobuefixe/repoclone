@@ -1,0 +1,17 @@
+38. Concatena duas strings.
+funcao receber()
+    sair=false;
+    enquanto(sair==false):
+        entrada("Insira uma palavra", palavra);
+        se(palavra É string):
+            sair=true;
+        senao:
+            imprime("ERRO INSIRA UMA PALAVRA, TENTE NOVAMENTE.");
+    return palavra;
+
+imprime("Irá inserir 2 palavras para as juntar:");
+palavra1=receber();
+palavra2=receber();
+
+final="palavra1 ", + " palavra2";
+imprime("No final ficou assim {final}");

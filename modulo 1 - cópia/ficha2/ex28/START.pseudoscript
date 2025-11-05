@@ -1,0 +1,54 @@
+28. Some duas matrizes e armazene o resultado numa terceira matriz.
+
+funcao mostrar(lista[]):
+    i=0;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<tamanho(lista[])):
+        imprime("{lista[i]} \n");
+        i=i+1;
+
+
+funcao matriz(lista[][]):
+    imprime("Insira 3 números para adicionar a um lado de uma matriz");
+    i=1;
+    lista[][];
+    enquanto(i<3)
+        numero=false;
+        enquanto(numero==false);
+            entrada("Insira o {i}º número",adicionar);
+            se(adicionar É INT):
+                lista[].adicionar(adicionar);
+                imprime("o {i}º número do primeiro lado é {adicionar}");
+                i=i+1;
+                numero=true;
+            senao:
+                imprime("Erro, Repita");
+
+    i=1;
+    imprime("Agora irá inserir o mesmo número de elementos para o segundo lado da matriz");
+    enquanto(i<3)
+        numero=false;
+        enquanto(numero==false);
+            entrada("Insira o {i}º número",adicionar);
+            se(adicionar É INT):
+                lista[][].adicionar(adicionar);
+                imprime("o {i}º número do primeiro lado é {adicionar}");
+                i=i+1;
+                numero=true;
+            senao:
+                imprime("Erro, Repita");
+    return lista[][];
+
+lista1[][]=funcao(lista1);
+lista2[][]=funcao(lista2);
+
+contador=0;
+contador2=0;
+    enquanto(contador<tamanho(lista1[][])):
+        enquanto(contador<tamanho(lista2[][])):
+            listafinal[contador][contador2]=lista1[contador][contador2]+lista2[contador][contador2];
+            contador2=contador2+1;
+        contador=contador+1;
+
+imprime("Aqui está a soma");
+mostrar(listafinal[][]);

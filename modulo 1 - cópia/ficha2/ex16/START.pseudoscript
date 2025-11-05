@@ -1,0 +1,48 @@
+16. Copie os elementos de um array para outro.
+funcao mostrar(lista[]):
+    i=1;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<=5):
+        imprime("{lista[i]} \n");
+
+
+imprime("Seja bem vindo :333");
+imprime("Insira 5 números para adicionar a um array");
+i=1;
+lista[];
+enquanto(i<=5):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+mostrar(lista[]);
+
+imprime("Insira mais 5 números para adicionar a um array e adicionar ao anterior");
+i=1;
+lista2[];
+enquanto(i<=5):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista2.adicionar(adicionar);
+            imprime(o {i}º número é {lista2[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+i=1;
+lista[];
+enquanto(i<=tamanho(lista[])):
+        lista.adicionar(lista2[i-1]);
+        i=i+1;
+
+mostrar(lista);

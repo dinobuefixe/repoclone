@@ -1,0 +1,26 @@
+37. Verifique se uma string é um palíndromo.
+
+funcao receber()
+    sair=false;
+    enquanto(sair==false):
+        entrada("Insira uma palavra", palavra);
+        se(palavra É string):
+            sair=true;
+        senao:
+            imprime("ERRO INSIRA UMA PALAVRA, TENTE NOVAMENTE.");
+    return palavra;
+
+palavra=receber();
+contrario[];
+i=1;
+cada(caracter EM palara)
+    temporario = caracter;
+    contrario[-i]=temporario;
+    i=i+1;
+
+se(contrario==palavra):
+    imprime("A palavra é um palindromo");
+senao:
+    imprime("A palavra não é um palindromo");
+
+

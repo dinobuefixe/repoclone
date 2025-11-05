@@ -1,0 +1,20 @@
+10. Preencha um array com valores fornecidos pelo utilizador.
+imprime("Seja bem vindo :333");
+imprime("Insira 5 números para adicionar a um array");
+i=1;
+lista[];
+enquanto(i<=5):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+imprime("A sua lista ficou assim :)")
+enquanto(i<=5):
+    imprime("{lista[i]} \n");

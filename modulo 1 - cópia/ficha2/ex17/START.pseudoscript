@@ -1,0 +1,33 @@
+17. Inverta a ordem dos elementos num array.
+funcao mostrar(lista[]):
+    i=0;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<tamanho(lista[])):
+        imprime("{lista[i]} \n");
+        i=i+1;
+        
+imprime("Insira 5 números para adicionar a um array");
+i=1;
+lista[];
+enquanto(i<=5):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao:
+            imprime("Erro, Repita");
+
+mostrar(lista[]);
+
+i=1;
+lista[];
+enquanto(i<=tamanho(lista[])/2):
+        temporario=lista[i-1];
+        lista[i-1]=lista[-i];
+        lista[-i]=temporario;
+        i=i+1;
+mostrar(lista[]);

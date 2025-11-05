@@ -1,0 +1,41 @@
+34. Mova os elementos de um array para a direita.
+
+funcao mostrar(lista[]):
+    i=0;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<tamanho(lista[])):
+        imprime("{lista[i]} \n");
+        i=i+1;
+
+funcao receber()
+    imprime("Insira números para adicionar a um array, caso queira sair escreva STOP");
+    sair=false;
+    lista[];
+    enquanto(sair==false):
+        numero=false;
+        enquanto(numero==false);
+            entrada("Insira o {i}º número",adicionar);
+            se(adicionar É INT):
+                lista.adicionar(adicionar);
+                imprime(o {i}º número é {lista[i]});
+                i=i+1;
+                numero=true;
+            senao(adicionar == "STOP"):
+                sair=true;
+            senao:
+                imprime("Erro, Repita");
+    return lista;
+
+funcao direita(lista[], quantos):
+    final[];
+    i=0;
+    enquanto(i<tamanho(lista)):
+        final[i]=lista[-quantos];
+    return final;
+
+lista=receber();
+entrada("Insira quantas casas para a direita quer mover?",quantos);
+final=direita(lista[],quantos);
+mostrar(final);
+
+

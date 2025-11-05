@@ -1,0 +1,20 @@
+36. Inverta uma string.
+
+funcao receber()
+    sair=false;
+    enquanto(sair==false):
+        entrada("Insira uma palavra", palavra);
+        se(palavra É string):
+            sair=true;
+        senao:
+            imprime("ERRO INSIRA UMA PALAVRA, TENTE NOVAMENTE.");
+    return palavra;
+
+palavra=receber();
+contrario[];
+enquanto(i<tamanho(palavra)):
+    contrario.adicionar(tamanho(palavra)-i);
+
+imprime("Aqui está a palavra ao contrario: {contrario}");
+
+

@@ -1,0 +1,11 @@
+40. 'Parta/Quebre/Divida' uma string num array de palavras.
+
+entrada("Insira uma frase para ser dividida pelos espaços", frase);
+
+lista[]=divide(frase por " ");
+i=0;
+imprime("A frase ficou assim dividida:");
+enquanto(i<tamanho(lista))
+    imprime("{lista[i]}");
+    i=i+1;
+    

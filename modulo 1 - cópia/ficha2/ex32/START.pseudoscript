@@ -1,0 +1,107 @@
+32. Implemente um algoritmo de pesquisa binária num array ordenado.
+
+funcao mostrar(lista[]):
+    i=0;
+    imprime("A sua lista ficou assim :)")
+    enquanto(i<tamanho(lista[])):
+        imprime("{lista[i]} \n");
+        i=i+1;
+
+funcao arredondar(tamanho):
+    se(tamanho%2=!0):
+        tamanho=tamanho+1;
+    return tamanho;
+
+
+funcao busca(procura, lista[]):
+    i=1;
+    tamanhoantigo=tamanho(lista[]);
+    tamanho=arredondar(tamanho)/2;
+
+    se(procura==lista[-1]):
+        final==tamannho;
+        return final;
+
+    se(procura==lista[0]):
+        final=tamanho;
+        return=tamanho;
+
+    enquanto(procura>lista[tamanho] E tamanho<tamanhoantigo):
+        tamanho=arredondar(tamanho);
+        tamanho= tamanho + (tamanho-1)/2;
+        se(procura == lista[tamanho]):
+            final=tamanho;
+
+    enquanto (procura<lista[tamanho]):
+        tamanho=arredondar(tamanho);
+        tamanho=tamanho-1/2;
+        se(procura == lista[tamanho]):
+            final=tamanho;
+    
+    se (procura==lista[tamanho+1]):
+        final=tamanho+1;
+    se(procura==lista[tamanho-1]):
+        final=tamanho-1;
+    se(final=!procura):
+
+
+funcao organizar(lista[]):
+    i=1;
+    enquanto(i<=tamanho(lista[])):
+        j=1;
+        temporario=9999999999999;
+        enquanto(j<=tamanho(lista[])):
+            se(lista[j-1]<=temporario E lista[j-1]>lista[i-1]):
+                temporario=lista[j-1];
+            j=j+1;
+        lista[j-1]=lista[i-1];
+        lista[i-1]=temporario;
+        i=i+1;
+        retorn lista[];
+    
+
+imprime("Insira números para adicionar a um array, caso queira sair escreva STOP");
+sair=false;
+lista[];
+enquanto(sair==false):
+    numero=false;
+    enquanto(numero==false);
+        entrada("Insira o {i}º número",adicionar);
+        se(adicionar É INT):
+            lista.adicionar(adicionar);
+            imprime(o {i}º número é {lista[i]});
+            i=i+1;
+            numero=true;
+        senao(adicionar == "STOP"):
+            sair=true;
+        senao:
+            imprime("Erro, Repita");
+
+mostrar(lista[]);
+imprime("A lista irá ser ordenada de forma crescente");
+
+i=1;
+enquanto(i<=tamanho(lista[])):
+    j=1;
+    temporario=0;
+    enquanto(j<=tamanho(lista[])):
+        se(lista[j-1]>=temporario E lista[j-1]<lista[i-1]):
+            temporario=lista[j-1];
+        j=j+1;
+    lista[j-1]=lista[i-1];
+    lista[i-1]=temporario;
+    i=i+1;
+    
+numero=false;
+enquanto(numero==false);
+        entrada("Insira o numero que pretende procurar",procura);
+        se(procura É INT):
+            numero=true;
+        senao:
+            imprime("ERRO, INSIRA UM NUMERO INTEIRO");
+            numero=false;
+            
+lista[]=organizar(lista[]);
+busca(procurar,lista[]);
+imprime("O valor procurado está na posição {volta}");
+mostrar(lista[]);

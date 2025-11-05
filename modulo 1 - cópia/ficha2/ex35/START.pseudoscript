@@ -1,0 +1,22 @@
+35. Conte o número de vogais numa string.
+
+funcao receber()
+    sair=false;
+    enquanto(sair==false):
+        entrada("Insira uma palavra", palavra);
+        se(palavra É string):
+            sair=true;
+        senao:
+            imprime("ERRO INSIRA UMA PALAVRA, TENTE NOVAMENTE.");
+    return palavra;
+
+
+vogais=[a,e,i,o,u,A,E,I,O,U];
+
+palavra=receber;
+
+cada(caracter):
+    se(caracter ESTA EM vogais):
+        contador=contador+1;
+
+imprime("Estão {contador} vogais na palavra");
