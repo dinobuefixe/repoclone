@@ -1,0 +1,75 @@
+8. Simple Quiz Game: Crie um jogo de quiz com perguntas de múltipla escolha. O programa
+deve rastrear a pontuação do jogador e fornecer feedback sobre as respostas corretas ou
+incorretas.
+
+modelo Quiz:
+    construtor(nome):
+        Quiz.nome = nome
+        Quiz.pontuacao = 0
+    
+    funcao verificacao():
+        sair=false
+        enquanto(sair==false):
+            entrada("Insira a resposta que quer", opcao)
+            se opcao>4 ou opcao<1:
+                imprime("Erro, escolha uma das opcões")
+                continua()
+            sair=true
+        retorne opcao
+
+    funcao primeiraPergunta():
+        imprime("Quem foi a primeira pessoa a viajar no Espaço?")
+        imprime("
+        1 --- Neil Armstrong
+        2 --- Marcelo Rebelo de Sousa
+        3 --- Yuri Gagarin
+        4 --- Buzz Aldrin")
+
+        opcao=verificacao()
+        se opcao==3:
+            Quiz.pontuacao = Quiz.pontuacao+300
+            imprime("Resposta certa")
+            retorne
+        imprime("Resposta errada")
+        retorne
+    
+    funcao segundaPergunta():
+        imprime("Quem pintou Mona Lisa?")
+        imprime("
+        1 --- Leonardo da Vinci
+        2 --- Van Gogh
+        3 --- Batman
+        4 --- Pablo Picasso")
+
+        opcao=verificacao()
+        se opcao==1:
+            Quiz.pontuacao = Quiz.pontuacao+300
+            imprime("Resposta certa")
+            retorne
+        imprime("Resposta errada")
+        retorne
+        
+
+    funcao terceiraPergunta():
+        imprime("Quem escreveu Os Lusíadas?")
+        imprime("
+        1 --- Fernando Pessoa
+        2 --- Luís Vaz de Camões
+        3 --- José Saramago
+        4 --- Eder")
+
+        opcao=verificacao()
+        se opcao==2:
+            Quiz.pontuacao = Quiz.pontuacao+300
+            imprime("Resposta certa")
+            retorne
+        imprime("Resposta errada")
+        retorne
+
+
+entrada("Insira o seu nome",nome)
+resultadoFinal=Quiz(nome)
+imprime(resultadoFinal.primeiraPergunta())
+imprime(resultadoFinal.segundaPergunta())
+imprime(resultadoFinal.terceiraPergunta())
+imprime("O seu resultado final foi {resultadoFinal.pontuacao} ")

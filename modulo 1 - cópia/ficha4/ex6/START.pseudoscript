@@ -1,0 +1,17 @@
+6. BMI Calculator: Crie um programa que calcule o índice de massa corporal (BMI) com base
+no peso e na altura do usuário. O programa deve indicar em qual faixa de BMI o usuário se
+encontra.
+
+modelo Calculadora:
+    construtor(peso, altura):
+        Calculadora.peso = peso
+        Calculadora.altura = altura
+
+    funcao calcular():
+        bmi = peso/(altura*altura)
+        imprime("O BMI é {bmi}")
+
+entrada("Insira o seu peso em KG" peso)
+entrada("Insira a sua altura em CM", altura)
+Calculadora(peso, altura)
+imprime(Calculadora.calcular())

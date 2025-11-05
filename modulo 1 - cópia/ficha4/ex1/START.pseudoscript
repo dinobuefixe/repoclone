@@ -1,0 +1,48 @@
+1. Calculator App: Crie um programa que simule uma calculadora básica, permitindo a entrada
+de dois números e realizando operações de adição, subtração, multiplicação e divisão.
+
+
+funcao menu()
+    opcao=""
+    imprime("Seja bem vindo a uma calculadora básica
+    1 --- Soma
+    2 --- Subtração 
+    3 --- Divisão
+    4 --- Multiplicação")
+    enquanto(opcao!=null):
+        entrada("Insira a opção que deseja: ",opcao)
+        se (opcao < 4 E opcao > 0):
+            retorne opcao;
+        imprime("Erro, tente denovo e insira um valor válido")
+        continua();
+
+modelo calculadoraBasica:
+    construtor(primeiroNumero, segundoNumero): 
+        calculadoraBasica.primeiroNumero = primeiroNumero
+        calculadoraBasica.segundoNumero = segundoNumero
+
+    funcao soma(primeiroNumero,segundoNumero):
+        retorne primeiroNumero + segundoNumero
+
+    funcao subtracao(primeiroNumero,segundoNumero):
+        retorne primeiroNumero - segundoNumero
+
+    funcao divisao(primeiroNumero,segundoNumero):
+        retorne primeiroNumero / segundoNumero
+
+    funcao multiplicacao(primeiroNumero,segundoNumero):
+        retorne primeiroNumero * segundoNumero
+
+opcao=menu()
+entrada("Insira o primeiro numero",primeiroNumero)
+entrada("Insira o segundo numero",segundoNumero)
+
+calculoFinal = calculadora(primeiroNumero, segundoNumero)
+se opcao == 1:
+    imprime(instancia.soma(primeiroNumero,segundoNumero))
+se opcao== 2:
+    imprime(instancia.subtracao(primeiroNumero,segundoNumero))
+se opcao== 3 :
+    imprime(instancia.divisao(primeiroNumero,segundoNumero))
+se opcao==4 : 
+    imprime(instancia.multiplicacao(primeiroNumero,segundoNumero))

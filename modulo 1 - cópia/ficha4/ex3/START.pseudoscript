@@ -1,0 +1,67 @@
+3. To-Do List: Crie uma aplicação de lista de tarefas. O programa deve permitir adicionar
+tarefas, marcar tarefas como concluídas e listar as tarefas pendentes.
+
+
+modelo Tarefa:
+    construtor(nome, descricao, estado):
+        Tarefa.nome = nome
+        Tarefa.descricao = descricao
+        Tarefa.estado = "Por fazer"
+
+    funcao adicionar():
+        imprime("Tarefa Adicionada")
+
+
+modelo Lista:
+    construtor(Tarefa): 
+        Lista.listaTarefas = []
+
+    funcao imprimeTarefaConcluida():
+        cada tarefa, dados em Lista.listaTarefas[]:
+            se tarefa.estado=="Concluida":
+                imprime("{tarefa} --- {dados.descricao}")
+
+    funcao imprimeTarefaPorFazer():
+        cada tarefa, dados em Lista.listaTarefas[]:
+            se tarefa.estado=="Por fazer":
+                imprime("{tarefa} --- {dados.descricao}")
+
+    funcao adicionarTarefa():
+        entrada("Insira o nome da tarefa", nome)
+        entrada("Insira a descrição da tarefa", descricao)
+        Lista.listaTarefas.adicionar(nome, descricao)
+        adicionar();
+
+    funcao concluirTarefa():
+        imprimeTarefaPorFazer()
+        imprime("Insira o nome da tarefa para concluir", tarefaParaConcluir)
+        se tarefaParaConcluir em listaTarefas:
+            Lista.listaTarefas.tarefaParaConcluir.estado="Concluida"
+            imprime("A tarefa foi concluida")
+
+funcao menu():
+    opcao=""
+    imprime("
+    1 --- Ver todas tarefas, primeiro as por fazer e depois as concluidas
+    2 --- Adicionar Tarefa
+    3 --- Concluir Tarefa
+    4 --- Sair")
+    enquanto(opcao!=null):
+    entrada("Insira a opção que deseja: ",opcao)
+    se (opcao < 4 E opcao > 0):
+        retorne opcao;
+    imprime("Erro, tente denovo e insira um valor válido")
+    continua();
+
+listaFinal=Lista()
+enquanto(opcao!=4)
+    opcao=menu()
+    se opcao == 1:
+        imprimeTarefaPorFazer()
+        imprimeTarefaConcluida()
+    se opcao==2:
+        adicionarTarefa()
+    se opcao==3:
+        concluirTarefa()
+
+imprime("Até a próxima :)")

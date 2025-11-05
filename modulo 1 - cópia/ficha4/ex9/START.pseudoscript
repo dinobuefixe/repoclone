@@ -1,0 +1,82 @@
+9. Inventory Management: Desenvolva um sistema simples de gestão de inventário para
+adicionar, remover e listar itens em um inventário fictício.
+
+modelo Item:
+    construtor(nome, quantidade)
+        Item.nome = nome
+        Item.quantidade = quantidade
+
+modelo Inventario:
+    construtor(Item):
+        Inventario.listaDeItens = []
+    
+    funcao menu():
+        opcao=""
+        imprime("
+        1 --- Ver Inventário
+        2 --- Adicionar Item
+        3 --- Alterar Item
+        4 --- Remover Item
+        5 --- Sair")
+        enquanto(opcao!=null):
+        entrada("Insira a opção que deseja: ",opcao)
+        se (opcao < 5 E opcao > 0):
+            retorne opcao;
+        imprime("Erro, tente denovo e insira um valor válido")
+        continua();
+
+    funcao adicionarItem():
+        entrada("Insira o nome do item para ser adicionado ao inventário", nome)
+        entrada("Insira a quantidade do item", quantidade)
+        se nome EM Inventario.listaDeItens:
+            Inventario.listaDeItens[nome]=quantidade + Inventario.listaDeItens[quantidade]
+            imprime("O item ja existia, foi adicionada a quantidade")
+            retorne
+        Inventario.listaDeItens.adicionar(nome, quantidade)
+        imprime("Item adicionado")
+
+    funcao mostrarInventario():
+        cada(item, dados EM Inventario.listaDeItens[]):
+            imprime("{Inventario.listaDeItens[nome]} --- {Inventario.listaDeItens[quantidade]}")
+
+    funcao alterarItem():
+        mostrarInventario()
+        entrada("Insira o nome do item que quer alterar", itemParaAlterar)
+        se itemParaAlterar EM Inventario.listaDeItens:
+            entrada("O Que pretende alterar?, Q para quantidade e N para nome", alteracao)
+            se (alteracao=="Q"):
+                entrada("Qual irá ser a quantidade?", quantidadeParaAlterar)
+                Inventario.listaDeItens[itemParaAlterar]= quantidadeParaAlterar
+                imprime("Quantidade do Item alterada")
+                retorne
+            se (alteracao=="N"):
+                entrada("Qual será o nome?", nomeParaAlterar)
+                Inventario.listaDeItens[itemParaAlterar]= nomeParaAlterar
+                imprime("Nome do Item alterado")
+                retorne
+            imprime("ERRO, insira uma das letras desejadas")
+        imprime("O Item não está na lista")
+
+    funcao removerItem():
+        mostrarInventario()
+        entrada("Insira o nome do item que quer apagar", itemParaApagar)
+        se itemParaApagar EM Inventario.listaDeItens:
+            Inventario.listaDeItens.apagar(itemParaApagar)
+            imprime("Item apagado")
+        imprime("O Item não está na lista")
+
+
+invFinal=Inventario(nome,quantidade)
+
+enquanto(opcao!=5)
+    opcao=menu()
+    se opcao == 1:
+        invFinal.mostrarInventario()
+    se opcao==2:
+        invFinal.adicionarItem()
+    se opcao==3:
+        invFinal.alterarItem()
+    se opcao==4:
+        invFinal.removerItem()
+
+imprime("Obrigado, Adeus")

@@ -1,0 +1,25 @@
+4. Temperature Converter: Faça um conversor de temperatura que permita ao usuário
+converter entre Celsius e Fahrenheit. O programa deve aceitar uma entrada de temperatura e
+realizar a conversão.
+
+
+modelo Temperaturas:
+    construtor(numeroInicial,resultado)
+        GuessNumber.numeroInicial =numeroInicial
+        GuessNumber.resultado =resultado
+
+    funcao calculo(numeroInicial,resultado):
+        enquanto(opcao!=1 OU opcao!=2)
+            entrada("Pretende passar de 
+            1 --- celsius para fahrenheit
+            2 --- fahrenheit para celsius", opcao)
+            imprime("Tente novamente")
+        entrada("Insira o numero que quer passar", numeroInicial)
+        se opcao==1:
+            resultado = numeroInicial *1,8 + 32
+        se opcao==2:
+            resultado = (numeroInicial- 32) / 1,8
+        imprime("O resultado é {resultado}")
+        
+tudo = Temperaturas(numeroInicial, resultado)
+imprime(tudo.calculo())

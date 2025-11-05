@@ -1,0 +1,16 @@
+10. Booking System: Crie uma aplicação de reservas que permita aos usuários agendar
+compromissos ou reservar quartos de hotel. O programa deve gerenciar datas e horários
+disponíveis.
+
+modelo Reserva:
+    construtor():
+        Reserva.nome = nome
+        Reserva.hotel=hotel
+        Reserva.quarto=quarto
+        Reserva.checkIn=ckechIn
+        Reserva.checkOut=checkOut
+        Reserva.preco=preco
+        Reserva.dias = dias
+
+
+modelo TodasReservas:   

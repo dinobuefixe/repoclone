@@ -1,0 +1,64 @@
+5. Simple Text Editor: Desenvolva um editor de texto simples que permita ao usuário criar,
+editar e salvar arquivos de texto.
+
+modelo BlocoDeNotas:
+    construtor():
+        BlocoDeNotas.documento = ()
+    
+    funcao criarFicheiro():
+        entrada("Insira o texto", texto)
+        entrada("Qual o nome do ficheiro?", nomeFicheiro)
+        nomeFinal = "ambientedetrabalho/"nomeFicheiro + ".txt"
+        BlocoDeNotas.documento.adicionar(nomeFinal) = textoInserido
+        imprime("Ficheiro guardado no ambiente de trabalho")
+   
+
+
+    funcao listarFicheiros():
+        cada ficheiro, texto em BlocoDeNotas.documento:
+            imprime("{ficheiro}")
+        entrada("Insira o nome do ficheiro que quer ver", nomeFicheiroProcurado)
+        se nomeFicheiroProcurado em BlocoDeNotas.documento():
+            entrada("Pretende 
+            1 --- Ver o ficheiro
+            2 --- Alterar o ficheiro
+            3 --- Apagar o ficheiro", opcao)
+            se opcao==1:
+                imprime("{texto.documento}")
+                retorne
+            se opcao==2:
+                alterarFicheiro()
+                retorne
+            se opcao==3:
+                apagarFicheiro()
+                retorne
+            imprime("Inválido, voltando ao menu")
+            retorne
+
+
+    funcao menu():
+            opcao=""
+            imprime("
+            1 --- Ver ficheiros
+            2 --- Criar ficheiro
+            3 --- Sair")
+            enquanto(opcao!=null):
+                entrada("Insira a opção que deseja: ",opcao)
+                se (opcao < 4 E opcao > 0):
+                    retorne opcao;
+                imprime("Erro, tente denovo e insira um valor válido")
+                continua();
+
+
+opcao=null;
+enquanto(opcao!=3):
+    opcao=menu();
+    se(opcao==1):
+        listarFicheiros();
+        continua()
+    se(opcao==2):
+        criarFicheiro();
+        continua()
+    se(opcao==3):
+
+imprime("Obrigado, Adeus")

@@ -1,0 +1,21 @@
+2. Guess the Number: Desenvolva um jogo em que o computador escolhe um número
+aleatório e o jogador tenta adivinhar qual é. O programa deve fornecer dicas para indicar se o
+palpite está muito alto ou muito baixo.
+
+modelo GuessNumber:
+    construtor(palpite,numeroEscolhido)
+        GuessNumber.palpite=palpite
+        GuessNumber.numeroEscolhido=aleatório(0,100)
+
+    funcao adivinhar(palpite,numeroEscolhido):
+        enquanto(palpite!=numeroEscolhido):
+            entrada("Insira um numero entre 0 e 100",palpite)
+            se(palpite>numeroEscolhido):
+                imprime("O palpite é maior que o numero")
+            se(palpite<numeroEscolhido):
+                imprme("O palpite é menor que o numero")
+
+
+jogoFinal = GuessNumber(palpite, numeroEscolhido)
+imprime(jogoFinal.adivinhar())
+imprime("Parabens, acertaste :) ")

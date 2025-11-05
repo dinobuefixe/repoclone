@@ -1,0 +1,17 @@
+7. Currency Converter: Desenvolva um conversor de moeda que permita ao usuário converter
+entre diferentes moedas, fornecendo taxas de câmbio atualizadas.
+
+modelo Moedas:
+    construtor(euro):
+        Moedas.euro = euro
+        Moedas.dolar = euro*1.16
+        Moedas.dolarCan = euro*1.62
+        Moedas.libra = euro*0.88
+
+    funcao apresentarTudo():
+        imprime("A quantidade de euros que inseriu fica:
+        {Moedas.dolar} dolares, {Moedas.dolarCan} dolares canadianos e {Moedas.libra} libras")
+
+entrada("Insira uma quantidade de euros para ser convertido para dolares, dolares canadianos e libras", euro)
+resultadoFinal=Moedas(euro)
+imprime(resultadoFinal.apresentarTudo())
