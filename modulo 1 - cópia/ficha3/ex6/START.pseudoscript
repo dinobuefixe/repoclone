@@ -1,0 +1,78 @@
+6. Registo de Compras: Criar um programa que permita ao utilizador registar suas
+compras, associando produtos e preços. O programa deve calcular o total das
+compras. Nota: O aluno deve criar um loop para permitir várias entradas de compras.
+
+
+funcao validarnum(valor)
+    se(valor NAO FLOAT):
+        imprime("ERRO, Insira um numero inteiro");
+        retorne false
+    retorne true
+
+funcao validarstring(valor)
+    se(valor NAO STRING):
+        imprime("ERRO, Insira uma palavra");
+        retorne false
+    retorne true
+
+
+funcao menu():
+    i=1
+    imprime("1 --- Adicionar Produto
+            2 --- Remover Produto
+            3 --- Listar Produtos
+            4 --- Sair");
+    enquanto(i==1)
+        entrada("Insira o número que pretende", opcao);
+        se(valor<=4 E valor>=1):
+            retorne opcao;
+        imprime("ERRO, Insira uma opção válida");
+    
+
+funcao mostrar(produtos):
+    total=0;
+    cada(chave, valor em produtos):
+        imprime("Produto: {produtos.nome} --- {produtos.preco}");
+        total=total+produtos.preco*produtos.quantidade;
+
+
+funcao adicionar(produtos):
+    entrada("Insira o nome do produto que pretende inserir", nome);
+    entrada("Insira o preço do produto", preco);
+    entrada("Insira a quantidade que comprou", quantidade);
+    se(validarnum(preco)==false OU validarstring(nome)==false OU validarnum(quantidade)==false):
+        imprime("ERRO, O nome tem de conter caracteres válidos e o preço tem de ser um número decimal e a quantidade um numero");
+        retorne;
+    se(nome EM produto.nome):
+        imprime("ERRO. O produto já existe na lista.");
+        retorne;
+    produtos.adicionar(nome)=nome, preco, quantidade;
+    imprime("Comprou o produto {produto.nome} {produto.quantidade} vezes e custa {produto.preco}");
+
+funcao remover(produtos):
+    mostrar(produtos);
+    entrada("Que produto pretende remover? \nEscreva o nome completo: ",remover);
+    se(remover em produto.chaves):
+        cada chave, valor em produtos:
+            se remover==produtos.nome:
+                continuar();
+            produtos2.adicionar(chave)=chave,valor;
+        retorne(produtos2);
+    imprime("ERRO. Certifique-se de que não escreveu o nome incorretamente.");
+    retorne;
+
+
+produtos("rato gamer bue fixe" -> 30.99 , "fones da hello kitty" -> 100.99 , "teclado costumizado bue sigma" -> 999.99 );
+
+enquanto(opcao!=4):
+    opcao=menu();
+    se opcao==1:
+        adicionar(produtos);  
+    se opcao==2:
+        produtos=remover(produtos);        
+    se opcao==3:
+        total=mostrar(produtos); 
+        imprime("O total é {total}");
+
+imprime("Adeus espero que tenha gostado de like e subscreva e ative o sininho es bue fixe");
+fechar();

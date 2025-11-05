@@ -1,0 +1,81 @@
+3. Calculadora de Médias: Criar um programa que calcule a média de notas fornecidas
+pelo utilizador para vários alunos. Nota: Deve questionar o utilizador de todas as
+inserções necessárias.
+
+
+funcao validarnum(valor)
+    se(valor NAO INT):
+        imprime("ERRO, Insira um numero inteiro");
+        retorne false
+    retorne true
+
+funcao validarstring(valor)
+    se(valor NAO STRING):
+        imprime("ERRO, Insira uma palavra");
+        retorne false
+    retorne true
+
+
+funcao modulos(turma):
+    enquanto (validar==false):
+        entrada("Quantos módulos tem?", modulos);
+        validar=validarnum(modulos);
+    i=0;
+    enquanto(i<modulos):
+        enquanto (validar==false):
+            entrada("Insira o nome do módulo:",turma(modulo));
+            validar=validarstring(turma(modulo));
+        i=i+1;
+
+
+funcao alunos(turma):
+    enquanto (validar==false):
+            entrada("Quantos alunos tem a turma? ",quantidade);
+            validar=validarnum(quantidade);
+    i=0;
+    enquanto(i<quantidade):
+        entrada("Insira os nomes dos alunos", turma(aluno)),
+        cada valor EM turma.modulos:
+            enquanto (validar==false):
+                entrada("Insira a nota do {aluno} no modulo {modulo}", turma(aluno.modulo[i])),
+                validar=validarnum(turma(aluno.modulo[i]));
+        i=i+1;
+        
+funcao mostrar(turma): 
+    imprime("M/A");
+    cada valor em turma.aluno:
+        imprime("{turma.aluno}");
+    i=0;
+    enquanto i<tamanho(modulo)
+        imprime("{modulo[i]} \n");
+        cada chave, valor em turma.aluno:
+            imprime("{turma(aluno.modulo[i])}");
+
+funcao media(modulo,turma,i);
+    media=0;
+    cada valor em turma.aluno:
+        media= media+turma(aluno.modulo[i]);
+    media=media/tamanho(turma.aluno);
+
+funcao media2(modulo,turma);
+    media=0;
+    i=0;
+    enquanto i<tamanho(modulo):
+        media= media+turma(aluno.modulo[]);
+        i=i+1;
+    media=media/tamanho(modulo);
+
+
+turma=();
+entrada("Insira o nome da sua turma",turma(nome));
+
+modulos(turma);
+alunos(turma);
+enquanto(i<tamanho(turma.nome))
+    media[i]=media(modulo,turma,i);
+    imprime("A média do {i}º módulo é {media[i]}");
+    i=i+1;
+    
+cada(valor em turma.nome):
+    valor=media2(modulo,turma);
+    imprime("A média do {turma.aluno}º aluno é {valor}");

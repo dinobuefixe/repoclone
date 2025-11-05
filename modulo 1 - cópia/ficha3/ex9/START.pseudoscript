@@ -1,0 +1,40 @@
+9. Ranking de Pontuações: Criar um programa que permita ao utilizador inserir nomes e
+pontuações de jogadores e, em seguida, mostrar um ranking dos jogadores com as
+melhores pontuações.
+
+
+funcao maior(jogadores,listaAIgnorar):
+    jogadorComMaisPontos = null
+    maiorPont=0
+    cada(jogador, pontos em jogadores):
+        se jogador em listaAIgnorar:
+            continua()
+        se pontos > maiorPont:
+            maiorPont = pontos
+            jogadorComMaisPontos = jogador
+
+    retorne jogadorComMaisPontos
+        
+
+listaJogadores = ()
+entrada("Insira quantos jogadores tem:",totalJogadores)
+jogadoresInseridos=0
+enquanto(jogadoresInseridos < totalJogadores):
+    entrada("Insira o nome do jogador: ",nome)
+    entrada("Insira a pontuação do jogador: ",pontuacao);
+    listaJogadores[nome] = pontuacao                                # jogador.adicionar(nome)=nome, pontuacao; ERRADO NAO FAZER ISTO
+    jogadoresInseridos=jogadoresInseridos+1;
+
+ranking=[];
+jogadoresOrdenados = 0
+enquanto(jogadoresOrdenados<tamanho(listaJogadores)):
+    jogMaiorPont=maior(listaJogadores,ranking);
+    ranking.adicionar(jogMaiorPont);
+    jogadoresOrdenados=jogadoresOrdenados+1;
+
+
+
+cada(chaveJogador em ranking):
+    imprime("{chaveJogador} --- {listaJogadores[chaveJogador]}")
+
+

@@ -1,0 +1,158 @@
+12. Sistema de Reservas de Viagens: Criar um programa que permita ao utilizador
+reservar voos, hotéis e alugar carros para uma viagem. Nota: O aluno deve criar
+estruturas para representar voos, hotéis e carros e permitir que o usuário faça
+reservas.
+
+
+funcao mostrarVoos(voos):
+    cada(nome, dados em voos):
+        imprime("{nome} --- {dados.preco}")
+
+    entrada("Insira o nome de onde quer ir por 3 dias dentro da lista: ", paraOnde)
+    se(nome EM voos):
+        retorne nome;
+    imprime("Erro, Insira um nome da lista")
+    retorne
+
+funcao escolherHotel(opcao,voos):
+    cada(dados EM voos(nome.hoteis)):
+        imprime("{dados.nome} --- {dados.preco}")
+    entrada("Que hotel pretende escolher? ",hotelEscolhido)
+    se(hotelEscolhido EM voos.hoteis):
+        imprime("Obrigado por escolher {hotelEscolhido}")
+        retorne hotelEscolhido
+    imprime("Erro, Insira um hotel da lista")
+    retorne
+
+funcao escolherCarro(opcao,voos):
+    cada(dados EM voos(nome.carros)):
+        imprime("{dados.nome} --- {dados.preco}")
+    entrada("Que carro pretende escolher? ",carroEscolhido)
+    se(carroEscolhido EM voos.carros):
+        imprime("Obrigado por escolher {carroEscolhido}")
+        retorne carroEscolhido
+    imprime("Erro, Insira um carro da lista")
+    retorne
+
+
+voos(nome)=(
+    (
+        "Lisboa",
+        preco -> 50,
+        hoteis
+        (
+            (
+                "Hotel Pestana"
+                preco -> 482
+            )
+            (
+                "Hotel Alisios"
+                preco -> 300
+            ) 
+            (
+                "Hotel Lisboa"
+                preco -> 100
+            )
+        ),
+        carros
+        (
+            (
+                
+                "Renault Clio"
+                preco -> 30
+            )
+            (
+                "Seat Ibiza"
+                preco -> 300
+            ) 
+            (
+                "Ferrari"
+                preco -> 3000
+            )
+        )
+    )
+    (
+        "Holanda",
+        preco -> 85,
+        hoteis
+        (
+            (
+                "Hotel Pestana"
+                preco -> 482
+            )
+            (
+                "Hotel Alisios"
+                preco -> 300
+            ) 
+            (
+                "Hotel Holanda"
+                preco -> 100
+            )
+        ),
+        carros
+        (
+            (
+                
+                "Renault Clio"
+                preco -> 30
+            )
+            (
+                "Seat Ibiza"
+                preco -> 300
+            ) 
+            (
+                "Lamborguini"
+                preco -> 3000
+            )
+        )
+    )
+    (
+        "Nova Iorque",
+        preco -> 300,
+        hoteis
+        (
+            (
+                "Hotel Pestana"
+                preco -> 482
+            )
+            (
+                "Hotel Alisios"
+                preco -> 300
+            ) 
+            (
+                "Hotel New York"
+                preco -> 100
+            )
+        ),
+        carros
+        (
+            (
+                
+                "Renault Clio"
+                preco -> 30
+            )
+            (
+                "Seat Ibiza"
+                preco -> 300
+            ) 
+            (
+                "Mazzerati"
+                preco -> 3000
+            )
+        )
+    )
+)
+
+
+opcao=0
+enquanto(opcao!=null):
+    se(opcao=mostrarVoos(voos)==null):
+        continua()
+    se(hotel=escolherHotel(opcao,voos)==null):
+        continua()
+    se(carro=escolherCarro(opcao,voos)==null):
+        continua()
+    imprime("A sua reserva está feita, Muito obrigado")
+    imprime("{opcao} --- {hotel} --- {carro}")
+    
+    

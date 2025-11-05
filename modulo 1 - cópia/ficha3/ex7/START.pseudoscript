@@ -1,0 +1,64 @@
+7. Agenda de Compromissos: Criar um programa que permita ao utilizador agendar
+compromissos e a sua ordem. O programa deve mostrar os compromissos ordenados
+
+funcao menu():
+    imprime("
+    1 --- Listar os compromissos
+    2 --- Adicionar compromisso
+    3 --- Remover compromisso
+    4 --- Sair");
+    enquanto(i==1)
+        entrada("Insira a opção que pretende", opcao);
+        se(valor<=4 E valor>=1):
+            retorne opcao;
+        imprime("ERRO, Insira uma opção válida");
+
+funcao validarnum(valor)
+    se(valor NAO INT):
+        imprime("ERRO, Insira um numero inteiro");
+        retorne false
+    retorne true
+
+funcao validarstring(valor)
+    se(valor NAO STRING):
+        imprime("ERRO, Insira uma palavra");
+        retorne false
+    retorne true
+
+
+funcao mostrar(compromissos):
+    i=0;
+    enquanto i<tamanho(compromisso):
+        imprime("{i+1}. --- ",compromisso[i]);
+        i=i+1;
+
+funcao adicionar(compromissos):
+    entrada("Que compromisso pretende adicionar?",texto);   
+    se(validarstring(texto)==false):
+        retorne;
+    compromissos.adicionar(texto);
+
+funcao remover(compromissos):
+    mostrar(compromissos);
+    entrada("Que compromisso pretende remover?\nIndique a posição", remover);
+    se(validarnum(remover)==false):
+        retorne;
+    remover=remover-1;
+    enquanto(i<tamanho(compromissos)):
+        se(compromissos[i]==remover):
+            continue();
+        final.adicionar(compromissos[i]);   
+        i=i+1;
+
+
+
+compromissos=[];
+enquanto(opcao!=4):
+    opcao=menu();
+    se opcao==1:
+        mostrar();
+    se opcao==2:
+        adicionar();      
+    se opcao==3:
+        remover();
+imprime("Adeus");

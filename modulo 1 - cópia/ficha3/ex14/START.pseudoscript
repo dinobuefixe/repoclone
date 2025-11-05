@@ -1,0 +1,185 @@
+14. Sistema de Biblioteca: Criar um sistema de biblioteca que permita ao utilizador
+pesquisar, emprestar e devolver livros. Nota: O aluno deve criar estruturas para
+representar os livros e o estado de empréstimo.
+
+
+biblioteca(nome)=
+(
+    (
+        "Livro de Ciencias",
+        disponibilidade -> "Sim",
+        paginas -> 192,
+        categoria -> "Informativo"
+    )  
+    (
+        "Livro de Programação",
+        disponibilidade -> "Não",
+        paginas -> 475,
+        categoria -> "Informativo"
+    )      
+    (
+        "O amor da joaninha e do joaozinho",
+        disponibilidade ->"Não",
+        paginas ->211,
+        categoria -> "Amor"
+    )
+    (
+        "A historia da guerra da atlantida",
+        disponibilidade ->"Sim",
+        paginas -> 396,
+        categoria -> "Ficção"
+    )
+    (
+        "Livro de matematica",
+        disponibilidade ->"Sim", 
+        paginas -> 274,
+        categoria ->"Informativo"
+    )
+    (
+        "Dicionario portugues",
+        disponibilidade ->"Sim",
+        paginas -> 402,
+        categoria -> "Dicionario"
+    )
+    (
+        "Dicionario Portugues Ingles",
+        disponibilidade ->"Sim",
+        paginas -> 684,
+        categoria -> "Dicionario"
+    )
+)
+
+alunos(nome)=
+(
+    (
+        "Alice Maria",
+        idade -> 13,
+        ano -> 8
+        turma -> "B"
+        temLivroReq -> "Sim"
+
+    )
+    (
+        "António Santos",
+        idade ->11,
+        ano -> 5,
+        turma -> "A"
+        temLivroReq -> "Sim"
+    )
+    (
+        "João Rodrigo",
+        idade -> 17,
+        ano -> 3,
+        turma -> "C"
+        temLivroReq -> "Sim"
+    )
+    (
+        "Dinis Fernandes",
+        idade ->14,
+        ano -> 8,
+        turma ->"C"
+        temLivroReq -> "Sim"
+    )
+)
+
+professores(nome)=
+(
+    (
+        "Jorge",
+        disciplina -> "Programação"
+        temLivroReq -> "Não"
+    )
+    (
+        "Etelvina",
+        disciplina -> "Português"
+        temLivroReq -> "Não"
+
+    )
+    (
+        "João",
+        disciplina -> "Matemática"
+        temLivroReq -> "Sim"
+    )
+)
+
+funcao menu():
+    opcao="";
+    imprime("
+    1 --- Mostrar todos os livros
+    2 --- Filtrar procura do livro
+    3 --- Sair")
+    enquanto(opcao!=null):
+        entrada("Insira a opção que deseja: ",opcao)
+        se (opcao < 4 E opcao > 0):
+            retorne opcao;
+        imprime("Erro, tente denovo e insira um valor válido")
+        continua();
+
+funcao mostrarLivros(biblioteca, pessoa):
+    cada(livro, dados em biblioteca):
+        imprime(" {livro} --- {dados.paginas} --- {dados.categoria} --- {dados.disponibilidade}")
+    entrada("Que livro pretende requesitar?", livroEscolhido)
+    se livroEscolhido EM biblioteca:
+        livroEscolhido.disponibilidade="Não"
+        pessoa.temLivroReq="Sim"
+        imprime("Livro requesitado, dirija se a biblioteca para ir recebe-lo")
+        retorne;
+    imprime("Livro não está na lista")
+
+
+
+funcao mostrarLivrosCategoria(biblioteca,nome):
+    imprime("{biblioteca.categoria}")
+    entrada("Quer ver os livros de que categoria?", categoriaEscolhida)
+    se categoriaEscolhida em biblioteca.categoria:
+        cada(livro, dados em biblioteca):
+            se dados.categoria ==categoriaEscolhida:
+                imprime(" {livro} --- {dados.paginas} --- {dados.categoria} --- {dados.disponibilidade}")
+        entrada("Que livro pretende requesitar?", livroEscolhido)
+        se livroEscolhido EM biblioteca:
+            livroEscolhido.disponibilidade="Não"
+            pessoa.temLivroReq="Sim"
+            imprime("Livro requesitado, dirija se a biblioteca para ir recebe-lo")
+            retorne;
+        imprime("Livro não está na lista")
+    imprime("Categoria não estána lista")
+
+
+
+
+
+validacaoInicial=false
+sairFim=false
+enquanto(validacaoInicial==false):
+    validacaoAlunoProf=false
+    enquanto(validacaoAlunoProf==false):
+        entrada("É aluno ou professor? A/P", alunoProf)
+        se(alunoProf == "A"):
+            entrada("Insira o seu nome", nome)
+            se nome EM professores:
+                se nome.temLivroReq == "Não"
+                    validacaoAlunoProf==true
+                imprime("Ainda tem um livro requesitado por devolver para poder requesitar outro")
+            imprime("Nome inválido")
+
+        se(alunoProf=="P"):
+            entrada("Insira o seu nome", nome)
+            se nome em alunos:
+                se nome.temLivroReq == "Não"
+                    validacaoAlunoProf==true
+                imprime("Ainda tem um livro requesitado por devolver para poder requesitar outro")
+            imprime("Nome inválido")
+        imprime("Erro, tente novamente")
+
+    enquanto(sairFim==false)
+        opcao=menu()
+        se(opcao==1):
+            mostrarLivros(biblioteca,nome)
+            continue()
+        se(opcao==2):
+            mostrarLivrosCategoria(biblioteca,nome)
+            continue()
+        se opcao==3:
+            sairFim=true
+
+imprime("Obrigado, até a próxima vez")

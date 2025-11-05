@@ -1,0 +1,18 @@
+2. Contagem de Letras: Criar um programa que conte a frequência de letras em uma
+frase fornecida pelo utilizador. Nota: O utilizador deve fazer a inserção da frase.
+
+funcao contar(frase):
+    cada caracter em frase:
+        se letras[caracter] > 0:
+            letras[caracter] = letras[caracter] + 1
+            continua();
+        letras[caracter] = 1;
+
+funcao mostrar(letras[]):
+    cada chave, valor EM letras:
+        imprime("Inseriu a letra {letras[chave]} {letras[valor] vezes}");
+
+entrada("Insira uma frase", frase);
+ 
+contar(frase);
+mostrar(letras[]);

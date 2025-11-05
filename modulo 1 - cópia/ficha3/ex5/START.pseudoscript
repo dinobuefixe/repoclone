@@ -1,0 +1,16 @@
+5. Tradutor Simples: Criar um dicionário com algumas palavras em um idioma e suas
+traduções. O utilizador deve fornecer uma palavra e o programa deve traduzi-la. Nota:
+O aluno deve criar um dicionário de traduções e solicitar a palavra ao utilizador.
+
+
+tradutor=("Ola" -> "Hello", "Adeus" ->"Goodbye", "Vermelho" -> "Red", - "Preto" -> "Black" , "Branco" -> "White");
+
+entrada("Insira uma palavra para ser traduzida", palavra);
+se(palavra EM tradutor):
+    cada(chave, valor em tradutor):
+        se(chave==palavra):
+            imprime("A tradução é {valor}");
+        se(valor==tradutor):
+            imprime("A tradução é {chave}");
+senao:
+    imprime("erro");

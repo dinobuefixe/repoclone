@@ -1,0 +1,14 @@
+10. Dicionário de Sinónimos: Criar um programa que forneça sinónimos para palavras
+fornecidas pelo utilizador. Nota: O aluno deve criar um dicionário de sinónimos.
+
+sinonimos=("Vermelho" -> "Encarnado", "Lar" ->"Casa", "Rápido" -> "Veloz", - "Tranquilo" -> "Calmo" , "Feliz" -> "Alegre");
+
+entrada("Insira uma palavra para mostrar um sinonimo", palavra);
+se(palavra EM sinonimos):
+    cada(chave, valor em sinonimos):
+        se(chave==palavra):
+            imprime("O Sinonimo é {valor}");
+        se(valor==sinonimos):
+            imprime("O Sinonimo é {chave}");
+senao:
+    imprime("Palavra não guardada :(");

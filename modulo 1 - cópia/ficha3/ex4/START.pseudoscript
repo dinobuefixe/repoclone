@@ -1,0 +1,71 @@
+4. Gestão de Stock: Criar um programa que faça a gestão de stock de produtos. O
+utilizador deve ser capaz de adicionar e remover produtos ao stock. Nota: O aluno
+deve criar opções para adicionar e remover produtos.
+
+funcao validarnum(valor)
+    se(valor NAO FLOAT):
+        imprime("ERRO, Insira um numero inteiro");
+        retorne false
+    retorne true
+
+funcao validarstring(valor)
+    se(valor NAO STRING):
+        imprime("ERRO, Insira uma palavra");
+        retorne false
+    retorne true
+
+
+funcao menu():
+    i=1
+    imprime("1 --- Adicionar Produto
+            2 --- Remover Produto
+            3 --- Listar Produtos
+            4 --- Sair");
+    enquanto(i==1)
+        entrada("Insira o número que pretende", opcao);
+        se(valor<=4 E valor>=1):
+            retorne opcao;
+        imprime("ERRO, Insira uma opção válida");
+    
+
+funcao mostrar(produtos):
+    cada(chave, valor em produtos):
+        imprime("Produto: {produtos.nome} --- {produtos.preco}");
+
+
+funcao adicionar(produtos):
+    entrada("Insira o nome do produto que pretende inserir", nome);
+    entrada("Insira o preço do produto", preco);
+    se(validarnum(preco)==false OU validarstring(nome)==false):
+        imprime("ERRO, O nome tem de conter caracteres válidos e o preço tem de ser um número decimal");
+        retorne;
+    se(nome EM produto.nome):
+        imprime("ERRO. O produto já existe na lista.");
+        retorne;
+    produtos.adicionar(nome)=nome, preco;
+    imprime("O produto {produto.nome} e custa {produto.preco}");
+
+funcao remover(produtos):
+    mostrar(produtos);
+    entrada("Que produto pretende remover? \nEscreva o nome completo: ",remover);
+    se(remover em produto.chaves):
+        cada chave, valor em produtos:
+            se remover==produtos.nome:
+                continuar();
+            produtos2.adicionar(chave)=chave,valor;
+        retorne(produtos2);
+    imprime("ERRO. Certifique-se de que não escreveu o nome incorretamente.");
+    retorne;
+
+produtos("rato gamer bue fixe" -> 30.99 , "fones da hello kitty" -> 100.99 , "teclado costumizado bue sigma" -> 999.99 );
+
+enquanto(opcao!=4):
+    opcao=menu();
+    se opcao==1:
+        adicionar(produtos);   #---feita
+    se opcao==2:
+        produtos=remover(produtos);         #----feita
+    se opcao==3:
+        mostrar(produtos);   #----feita
+imprime("Adeus espero que tenha gostado de like e subscreva e ative o sininho es bue fixe");
+fechar();

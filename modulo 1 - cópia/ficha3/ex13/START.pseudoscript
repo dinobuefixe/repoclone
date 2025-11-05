@@ -1,0 +1,158 @@
+13. Registo de Finanças Pessoais: Criar um programa que permita ao utilizador registar
+despesas e receitas pessoais. O programa deve calcular o saldo atual. Nota: O aluno
+deve criar estruturas para representar despesas e receitas.
+
+financas(pessoa)=(
+    (
+        "Jõao",
+        saldo -> 194.23,
+        despesas(nome)=
+        (
+            (
+                "Batatas fritas",
+                preco -> 2.99
+            )
+            (
+                "Sandes",
+                preco -> 4.23
+            )
+            (
+                "Café",
+                preco -> 0.70
+            )
+        )
+        receitas(nome)=
+        (
+            (
+                "Ordenado",
+                quanto ->582.21
+            )
+            (
+                "Transferencia",
+                quanto -> 50.00
+            )
+            (
+                "Deposito",
+                quanto -> 20.00
+            )
+        )
+    )
+    (
+        "Afonso",
+        saldo -> 8923.55,
+        despesas(nome)=
+        (
+            (
+                "Netflix",
+                preco -> 20.99
+            )
+            (
+                "McDonalds",
+                preco -> 13.87
+            )
+            (
+                "Gira-Discos",
+                preco -> 119.99
+            )
+        )
+        receitas(nome)=
+        (
+            (
+                "Ordenado",
+                quanto ->10938.32
+            )
+            (
+                "Ordenado",
+                quanto -> 8562.31
+            )
+            (
+                "Deposito",
+                quanto -> 200.00
+            )
+        )
+    )
+    (
+        "Rodrigo",
+        saldo -> 1.39,
+        despesas(nome)=
+        (
+            (
+                "Café",
+                preco -> 0.60
+            )
+            (
+                "Camisa",
+                preco -> 7.00
+            )
+            (
+                "Calças",
+                preco -> 11.99
+            )
+        )
+        receitas(nome)=
+        (
+            (
+               "Transferencia",
+                quanto -> 21.30
+            )
+            (
+                "Ordenado",
+                quanto -> 700.00
+            )
+            (
+                "Ordenado",
+                quanto ->700.00
+            )
+        )
+    )
+)
+
+funcao menu(financas):
+    opcao=null;
+    imprime("
+    1 --- Ver Saldo
+    2 --- Histórico de despesas
+    3 --- Histórico de receitas
+    4 --- Sair");
+    enquanto(opcao!=null):
+        entrada("Insira a opção que deseja: ",opcao)
+        se (opcao < 5 E opcao > 0):
+            retorne opcao;
+        imprime("Erro, tente denovo e insira um valor válido")
+        continua();
+
+funcao mostrarSaldo(financas,nome):
+    imprime("{financas.nome} --- {nome.saldo}")
+
+funcao historicoDespesas(financas,nome):
+    cada(dados EM financas(nome.despesas)):
+        imprime("{dados.nome} --- {dados.preco}")
+    
+
+funcao historicoReceitas(financas,nome):
+    cada(dados EM financas(nome.receitas)):
+        imprime("{dados.nome} --- {dados.quanto}")
+
+
+sair=false
+enquanto(sair!=true):
+    entrada("Insira o seu nome, se não tem conta escreva STOP", nome)
+    se(nome NAO EM financas):
+        imprime("Nome inválido, tente novamente")
+        continua()
+    se(nome=="STOP"):
+        sair=true
+    enquanto(sair!=true)
+        opcao=menu(financas)
+        se(opcao==1):
+            mostrarSaldo(financas,nome)
+            continue()
+        se(opcao==2):
+            historicoDespesas(financas,nome)
+            continue()
+        se(opcao==3):
+            historicoReceitas(financas,nome)
+            continue()
+
+imprime("Obrigado, até a próxima vez")
+

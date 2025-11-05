@@ -1,0 +1,17 @@
+8. Calculadora de Idade: Criar um programa que calcule a idade de várias pessoas com
+base no seu ano de nascimento. Nota: O aluno deve solicitar o ano de nascimento ao
+utilizador.
+
+lista=();
+enquanto(nome!="STOP"):
+    entrada("Insira o nome da pessoa, se quiser parar escreva STOP",nome)
+    entrada("Insira o seu ano de nascimento", ano);
+    se(ano<2025 E ano>1900):
+        lista(nome)=nome,ano;
+
+cada(chave, valor em lista):
+    lista(idade)=2025-lista(ano)
+
+cada(chave, valor em lista):
+    imprime("A idade dx {lista.nome} é {lista.idade}");
+    

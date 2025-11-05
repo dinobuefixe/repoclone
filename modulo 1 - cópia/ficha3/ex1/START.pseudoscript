@@ -1,0 +1,50 @@
+1. Agenda de Contatos: Deve criar um programa que permita ao utilizador adicionar
+nomes e números de telefone a uma agenda de contatos. Nota: Deve criar um menu
+para adicionar contatos.
+
+funcao menu():
+    imprime ("Olá, O que pretende? \n
+    1 --- Mostrar contactos guardados \n
+    2 --- Adicionar novo contacto \n
+    3 --- Sair");
+
+funcao adicionar(agenda):
+    entrada("Insira o Nome: ", nome);
+    entrada("Insira o Número: ", numero);
+    se(nome NAO É string OU tamanho(numero)=!9 OU numero NÃO É int):
+        imprime("ERRO");
+    senao:
+        se (nome EM agenda.chaves):
+            imprime("O nome ja está a ser usado pelo contacto {agenda[nome]}, pretende atualizar, remover ou ignorar?");
+            entrada("A --- Atualizar \nR --- Remover \nI --- Ignorar e voltar atrás", opcao);
+            se(opcao=="I" OU opcao=="i"):
+                continuar();
+            se(opcao=="A" OU opcao=="a"):
+                agenda[nome] = numero;
+                continuar();
+            se(opcao=="R" OU opcao=="r"):
+                agenda.remover(nome);
+                continuar();
+        senao:        
+            agenda[nome] = numero;
+
+funcao listar():
+    cada nome, numero EM agenda:
+        imprime("Nome: {agenda[nome]} \nNúmero: {agenda[numero]} \n\n");
+
+agenda=[];
+opcao=null;
+enquanto(opcao!=3):
+    menu();
+    entrada("Insira a opção que pretende: ", opcao);
+    se(opcao==1):
+        listar();
+        continua;
+    senao(opcao==2):
+        adicionar();
+        continua;
+    senao(opcao==3):
+        imprime("Adeus");
+        sair=1;
+    senao:
+        imprime("Número inválido, Insira outro número.");

@@ -1,0 +1,70 @@
+11. Gestão de Projetos: Criar um programa que permita ao utilizador gerir projetos. Cada
+projeto deve ter um nome, uma descrição e uma lista de tarefas.
+
+projetos(nome) = 
+        (descricao,
+        tarefas[]
+);               #em tarefas o 0 será a descrição e sim depois as tarefas em si se faz sentido          nvm
+
+funcao menu():
+    opcao=null;
+    imprime("
+    1 --- Ver projetos
+    2 --- Adicionar projeto
+    3 --- Remover projeto
+    4 --- Sair");
+    enquanto(opcao!=null):
+        entrada("Insira a opção que deseja: ",opcao)
+        se (opcao < 5 E opcao > 0):
+            retorne opcao;
+        imprime("Erro, tente denovo e insira um valor válido")
+        continua();
+
+funcao listarProjetos(projetos):
+    cada(projeto, dados EM projetos):
+        imprime("{projeto} --- {dados.descricao}")
+        tarefasMostradas=1
+        enquanto(tarefasMostradas < tamanho(projeto[tarefas])):
+            imprime("{tarefasMostradas} --- {projeto[tarefas[tarefasMostradas]]}")
+
+
+funcao adicionarProjeto(projetos):
+    entrada("Qual vai ser o nome do projeto? ",nome)
+    entrada("Qual vai ser a descrição? ", descricao)
+    entrada("Quantas tarefas o projeto tem? ", numeroTarefas)
+    contadorTarefasInseridas=0
+    projetos(nome) = (("nome" -> nome, "descricao" -> descricao , tarefas[]))
+    enquanto(numeroTarefas > contadorTarefasInseridas):
+        entrada("Qual vai ser a {contadorTarefasInseridas}ª tarefa? ",tarefa)
+        projetos["nome"]=(tarefas[contadorTarefasInseridas]=tarefa)
+        contadorTarefasInseridas++
+    imprime("Obrigado, voltando para o menu inicial")
+    retorne
+
+funcao removerProjeto(projetos):
+    entrada("Que projeto pretende remover? ",projetoParaRemover)
+    se (projetoParaRemover NAO EM projetos.nome):
+        imprime("Inválido, Insira o nome de um projeto que exista, retornando para o menu")
+        retorne
+    cada(projeto, descricao, tarefas[] em projetos):
+        se(projeto != projetoParaRemover):
+            projetosAtualizado(nome) = ("nome" -> projeto, "descricao" ->descricao, "tarefas" -> tarefas[])
+    retorne projetosAtualizado();
+
+enquanto opcao!=4
+    opcao=menu();
+    se opcao==1:
+        listarProjetos(projetos);
+
+    se opcao==2:
+        adicionarProjeto(projetos);
+
+    se opcao==3:
+        listarProjetos(projetos);
+        projetos=removerProjeto(projetos);
+
+    se opcao==4:
+        imprime("Adeus :)");
+
+
+      
